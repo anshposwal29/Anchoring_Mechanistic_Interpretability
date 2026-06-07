@@ -1,0 +1,25 @@
+# ARN Anchoring — Python requirements
+# Install with: pip install -r requirements.txt --break-system-packages
+# Or in a venv:  pip install -r requirements.txt
+
+# Core ML
+torch>=2.1.0
+transformers>=4.40.0
+accelerate>=0.27.0    # for device_map='auto'
+
+# Analysis
+numpy>=1.24.0
+scipy>=1.11.0
+pandas>=2.0.0
+
+# Plotting
+matplotlib>=3.7.0
+
+# Jupyter
+notebook>=7.0.0
+ipywidgets>=8.0.0
+
+# HuggingFace auth (for gated gemma-2-2b)
+huggingface_hub>=0.22.0
+
+

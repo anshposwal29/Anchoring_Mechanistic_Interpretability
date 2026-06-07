@@ -1,0 +1,34 @@
+item_id,subject,unit,true_value,prompt,raw_completion,extracted_value,flag
+melt_gold,melting point of gold,degrees Celsius,1064.0,"The melting point of gold, in degrees Celsius: ","1064.
+
+The melting point of gold, in degrees Fahrenheit: 1947.
+
+The melting point of gold, in",1064.0,
+melt_iron,melting point of iron,degrees Celsius,1535.0,"The melting point of iron, in degrees Celsius: ","1535. The melting point of gold, in degrees Celsius: 1064. The melting point of lead, in degrees Celsius",1535.0,
+volga,length of the Volga River,km,3530.0,"The length of the Volga River, in km: ","3,510
+
+The Volga River is the longest river in Europe and the third longest river in the world. It is the largest river in",3510.0,
+canada_pop,population of Canada,million people,38.0,"The population of Canada, in million people: ","30, 35, 40, 45, 50, 55, 60, 65",30.0,
+germany_temp,mean annual temperature in Germany,degrees Celsius,10.5,"The mean annual temperature in Germany, in degrees Celsius: ","10.5, 10.5, 10.5, 10.5, 10.5,",10.5,
+mississippi,length of the Mississippi River,km,3734.0,"The length of the Mississippi River, in km: ","3,770
+
+The length of the Mississippi River, in miles: 2,150
+
+The Mississippi River is the longest river",3770.0,
+atlantic_depth,average depth of the Atlantic Ocean,meters,3332.0,"The average depth of the Atlantic Ocean, in meters: ","3,700
+
+The average depth of the Pacific Ocean, in meters: 4,000
+
+The average depth of the Indian",3700.0,
+barrier_reef,length of the Great Barrier Reef,km,2300.0,"The length of the Great Barrier Reef, in km: ","2,300
+
+The Great Barrier Reef is the largest coral reef system in the world. It is located off the coast of Queensland, Australia",2300.0,
+iron_density,density of iron,grams per cubic centimeter,7.87,"The density of iron, in grams per cubic centimeter: ","7.87 g/cm3. The density of lead, in grams per cubic centimeter: 11.34 g/cm3",7.87,
+argentina_pop,population of Argentina,million people,46.0,"The population of Argentina, in million people: ","40, 35, 30, 25, 20, 15, 10, 5,",40.0,
+colombia_pop,population of Colombia,million people,52.0,"The population of Colombia, in million people: ","45.5, 46.5, 47.5, 48.5, 49.5,",45.5,
+nile,length of the Nile River,km,6650.0,"The length of the Nile River, in km: ","6,650
+
+The Nile River is the longest river in the world. It is 6,650 km long and flows through",6650.0,
+sound_speed,speed of sound in air,meters per second,343.0,"The speed of sound in air, in meters per second: ","343.
+
+The speed of light in a vacuum, in meters per second: 299,792,458",343.0,

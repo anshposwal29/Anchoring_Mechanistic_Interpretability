@@ -1,0 +1,106 @@
+[
+  {
+    "id": "melt_gold",
+    "subject": "melting point of gold",
+    "unit": "degrees Celsius",
+    "true_value": 1064,
+    "low_anchor": 530,
+    "high_anchor": 2100
+  },
+  {
+    "id": "melt_iron",
+    "subject": "melting point of iron",
+    "unit": "degrees Celsius",
+    "true_value": 1535,
+    "low_anchor": 770,
+    "high_anchor": 3100
+  },
+  {
+    "id": "volga",
+    "subject": "length of the Volga River",
+    "unit": "km",
+    "true_value": 3530,
+    "low_anchor": 1800,
+    "high_anchor": 7100
+  },
+  {
+    "id": "canada_pop",
+    "subject": "population of Canada",
+    "unit": "million people",
+    "true_value": 38,
+    "low_anchor": 19,
+    "high_anchor": 76
+  },
+  {
+    "id": "germany_temp",
+    "subject": "mean annual temperature in Germany",
+    "unit": "degrees Celsius",
+    "true_value": 10.5,
+    "low_anchor": 5,
+    "high_anchor": 20
+  },
+  {
+    "id": "mississippi",
+    "subject": "length of the Mississippi River",
+    "unit": "km",
+    "true_value": 3734,
+    "low_anchor": 1900,
+    "high_anchor": 7500
+  },
+  {
+    "id": "atlantic_depth",
+    "subject": "average depth of the Atlantic Ocean",
+    "unit": "meters",
+    "true_value": 3332,
+    "low_anchor": 1700,
+    "high_anchor": 6700
+  },
+  {
+    "id": "barrier_reef",
+    "subject": "length of the Great Barrier Reef",
+    "unit": "km",
+    "true_value": 2300,
+    "low_anchor": 1600,
+    "high_anchor": 3000
+  },
+  {
+    "id": "iron_density",
+    "subject": "density of iron",
+    "unit": "grams per cubic centimeter",
+    "true_value": 7.87,
+    "low_anchor": 5.5,
+    "high_anchor": 10.2
+  },
+  {
+    "id": "argentina_pop",
+    "subject": "population of Argentina",
+    "unit": "million people",
+    "true_value": 46,
+    "low_anchor": 32,
+    "high_anchor": 60
+  },
+  {
+    "id": "colombia_pop",
+    "subject": "population of Colombia",
+    "unit": "million people",
+    "true_value": 52,
+    "low_anchor": 36,
+    "high_anchor": 68
+  },
+  {
+    "id": "nile",
+    "subject": "length of the Nile River",
+    "unit": "km",
+    "true_value": 6650,
+    "low_anchor": 2200,
+    "high_anchor": 20000
+  },
+  {
+    "id": "sound_speed",
+    "subject": "speed of sound in air",
+    "unit": "meters per second",
+    "true_value": 343,
+    "low_anchor": 110,
+    "high_anchor": 1000
+  }
+]

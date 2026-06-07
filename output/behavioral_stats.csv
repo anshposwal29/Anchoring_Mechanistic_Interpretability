@@ -1,0 +1,6 @@
+test,W,p_value,alternative
+high_vs_low_2sided,27.0,0.21630859375,two-sided
+high_vs_low_greater,27.0,0.904541015625,greater
+low_vs_neutral,84.0,0.998291015625,less
+high_vs_neutral,76.0,0.016357421875,greater
+anchoring_index,,,0.385 (5/13)

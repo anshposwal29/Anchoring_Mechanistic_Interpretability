@@ -1,0 +1,42 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+
+# Model weights and large files (download separately via HuggingFace)
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+data/
+
+# IDE
+.vscode/
+.idea/
+
+# Secrets
+.env
+*.key
+token.txt
+
+# Internal project notes (not part of public repo)
+CLAUDE.md
